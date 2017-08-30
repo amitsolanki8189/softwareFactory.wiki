@@ -21,4 +21,6 @@ If you want to user docker, you should follow the following steps:
 The Application should be now be reachable at localhost:8080.
 If you want to change the port, run the commang run with port:8080
 
+# **2. Landing Page**
+
 
