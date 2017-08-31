@@ -4,6 +4,7 @@
 <br>
 
  **1. Installation - Getting Started**
+<br>
 This directory contains the client side of the application. 
 In order to run it, you can clone the repository from Spring Tool Suite (STS). 
 If you have any errors, Update the Project (Maven -> Update Project).
@@ -49,7 +50,10 @@ The column <strong>Run Stop</strong> can have two button (yellow and green) or j
 <br>
 The <strong> Run Latest Commit </strong> button (the green one) launches an Analysis of the latest commit of the repository. If the last analysed commit is also the latest of the repository, nothing is done.
 The <strong> Run as Scheduled </strong> button (the yellow one) launches an Analysis considering the last analysed commit till the latest one. If the last analysed commit is also the latest of the repository, nothing is done.
-If an Analysis has status "Queued" or "Processing", in the column is visible a <strong>Stop</strong> button, who stops the current Analysis.
+If an Analysis has status "Queued" or "Processing", in the column is visible a <strong>Stop</strong> button, that stops the current Analysis.
 
-
+The <strong>Edit</strong> button allows the user to Shows the Project Settings and edit them.
+The <strong>Delete</strong> button allows the user to delete the current Project.
+The <strong>Manual Analysis </strong> button allows user to insert sha of commits to Analyse (one per line).
+If the sha is already analysed, it will be skipped.
 
