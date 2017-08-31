@@ -57,3 +57,20 @@ The <strong>Delete</strong> button allows the user to delete the current Project
 The <strong>Manual Analysis </strong> button allows user to insert sha of commits to Analyse (one per line).
 If the sha is already analysed, it will be skipped.
 
+**3. Insert New Project**
+<br>
+From this page it is possible to insert a new Project to analyse. 
+
+<strong>Project Name </strong> is the name of project that will be seen both in the WebApp and Sonarqube.
+<strong>The Project Name must be unique!</strong> if you try to insert an existing Name, you will get an error message!
+
+<strong>Repository's URL </strong> is the one of the Git repository. It must finish with .git
+
+<strong>Sonarkey </strong> is the key used for the sonar scanner. It must be alphanumerish!
+
+There is an option to analyse even <strong>Past commits (historical analysis)</strong> 
+The user can analyse all of them or just Groups.
+Interval 5, for instance, will analyse a commit every 5.
+
+
+
