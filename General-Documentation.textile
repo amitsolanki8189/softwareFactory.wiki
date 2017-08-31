@@ -23,4 +23,6 @@ If you want to change the port, run the commang run with port:8080
 
 # **2. Landing Page**
 
+Once Logged you should be able to see the Landing Page.
+
 
