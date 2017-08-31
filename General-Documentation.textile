@@ -20,9 +20,15 @@ If you want to user docker, you should follow the following steps:
 
 The Application should be now be reachable at localhost:8080.
 If you want to change the port, run the commang run with port:8080
-
+GREEN Icon means that more than 70% of last week had were successfull
+YELLOW means that successfull weekly rate is between 30% and 70%
+RED  means that the weakly rate is under the 30%
 # **2. Landing Page**
 
-Once Logged you should be able to see the Landing Page.
+Once Logged you should be able to see the Landing Page. 
+The Landing Page contains a table with every Project, the user is analysing.
+
+The first column gives an Overview of results of last week:
+
 
 
