@@ -41,6 +41,15 @@ Queued
 Finished</i>
 Only one Analysis at the same time can be in the Processing State.
 
+The column <strong>Completation</strong> shows the analysed commits over the total ones. 
+The Count of the total ones is updated every two hours, for this reason the value can be
+different from actual one.
+
+The column <strong>Run Stop</strong> can have two button (yellow and green) or just one button (red).
+<br>
+The <strong> Run Latest Commit </strong> button (the green one) launches an Analysis of the latest commit of the repository. If the last analysed commit is also the latest of the repository, nothing is done.
+The <strong> Run as Scheduled </strong> button (the yellow one) launches an Analysis considering the last analysed commit till the latest one. If the last analysed commit is also the latest of the repository, nothing is done.
+If an Analysis has status "Queued" or "Processing", in the column is visible a <strong>Stop</strong> button, who stops the current Analysis.
 
 
 
