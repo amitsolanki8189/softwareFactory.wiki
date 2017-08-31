@@ -26,7 +26,9 @@ YELLOW means that successfull weekly rate is between 30% and 70%
 RED  means that the weakly rate is under the 30%
 <br>
  **2. Landing Page**
-
+<br>
+<a href="https://ibb.co/cNvhnQ"><img src="https://preview.ibb.co/fwExMk/landing_Page.png" alt="landing_Page" border="0"></a>
+<br>
 Once Logged you should be able to see the Landing Page. 
 The Landing Page contains a table with every Project, the user is analysing.
 
@@ -59,6 +61,8 @@ If the sha is already analysed, it will be skipped.
 
 **3. Insert New Project**
 <br>
+<a href="https://ibb.co/eu7Z1k"><img src="https://preview.ibb.co/fo8JSQ/new_Project.png" alt="new_Project" border="0"></a>
+<br>
 From this page it is possible to insert a new Project to analyse. 
 
 <strong>Project Name </strong> is the name of project that will be seen both in the WebApp and Sonarqube.
@@ -80,9 +84,17 @@ will be analysed. The check will be done at 12 am and 12 pm daily.
 
 After the Registration: the latest commit is analysed by default!
 
+**4. Detail Project**
+<br>
+<a href="https://ibb.co/bueKZ5"><img src="https://preview.ibb.co/f0Z8SQ/Detail.png" alt="Detail" border="0"></a>
+<br>
 
-
-
+In this page, the user can see the commits analysed ordered per commit date.
+if the result is failure, the user can get the stacktrace. 
+If a schedule is set, the user delete or modify it.
+If no schedule is set, the user can set a new one 
+<br>
+<a href="https://ibb.co/d94KZ5"><img src="https://preview.ibb.co/dHnHMk/Erroer.png" alt="Erroer" border="0"></a>
 
 
 
