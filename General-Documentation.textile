@@ -70,7 +70,19 @@ From this page it is possible to insert a new Project to analyse.
 
 There is an option to analyse even <strong>Past commits (historical analysis)</strong> 
 The user can analyse all of them or just Groups.
-Interval 5, for instance, will analyse a commit every 5.
+Interval 5, for instance, will analyse a commit every 5 till Time.NOW
+The latest commit is always analysed!
+
+The last part of the page is about the scheduling:
+It is possible to schedule Analysis from a starting date with a repetition time.
+It is also possible just to enter an interval: in this case just a commit every n 
+will be analysed. The check will be done at 12 am and 12 pm daily.
+
+After the Registration: the latest commit is analysed by default!
+
+
+
+
 
 
 
